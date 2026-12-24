@@ -1,0 +1,55 @@
+# Wyscigi lodek. Po zmianach: /boatrace admin reload (dziala od nastepnego wyscigu)
+wlaczone: true
+
+# Tryb po starcie serwera: bmw = auta i garaz, basic = lodki i zwykla poczekalnia.
+# W grze: /boatrace admin mode basic albo bmw, dziala do nastepnego startu serwera.
+tryb: bmw
+# Jezyk dla wszystkich: pl albo en. W grze: /boatrace admin language pl albo en
+jezyk: pl
+
+# swieta = ozdoby i swiateczne lodki, zwykly = bez tego.
+# W grze: /boatrace admin theme christmas albo normal. Zmiana tutaj dziala po restarcie.
+motyw: swieta
+
+# Ile sekund czeka sie na graczy. Przy pelnym skladzie start jest od razu.
+czekanie: 60
+# Od ilu graczy wyscig rusza po odczekaniu.
+min-graczy: 1
+# Najwyzej 8, tyle jest pol startowych.
+maks-graczy: 8
+okrazenia: 3
+# Ile sekund maja pozostali, gdy pierwszy dojedzie do mety.
+po-pierwszym: 90
+
+# Prezenty na torze
+prezenty: true
+maks-turbo: 5
+# Ile sekund trwa jedno turbo
+turbo: 3
+# Na ile sekund zatrzymuje dzwonek, kula i sniezka, i ile potem trwa ochrona
+stop: 2
+ochrona: 3
+
+# true = gracze wchodza tylko przez NPC (admin dalej moze komenda)
+tylko-npc: false
+# Tablica z pozycja. Wylacz, gdy masz wlasna, np. w TAB. Dane daje PlaceholderAPI:
+# %boatrace_stan% (czeka/wyscig) %boatrace_pozycja% %boatrace_okrazenie% %boatrace_czas% %boatrace_m1% %boatrace_m2% %boatrace_m3% %boatrace_gracze% %boatrace_start%
+scoreboard: true
+
+# Mapka toru i modele prezentow. Nic nie trzeba ustawiac, paczka pobiera sie sama z internetu.
+# Bez niej gracz widzi prezenty z klockow i nie ma mapki.
+resource-pack: true
+# Tylko gdy chcesz wlasna kopie: bezposredni link do pliku z folderu pluginu
+# (wyscigi-paczka.zip i wyscigi-paczka-swieta.zip). Puste = gotowy link.
+resource-pack-adres: ''
+resource-pack-adres-swieta: ''
+
+# Admini wyscigow (nicki). Maja komendy /boatrace admin bez opa i nic poza tym.
+# Jest tu autor pluginu, zeby mogl pomoc w ustawieniach. Nie chcesz? Usun nick i wpisz /boatrace admin reload.
+# Uwaga: na serwerze bez premium (online-mode=false) wpisuj tylko nicki chronione haslem.
+adminy: [Uranium92x]
+
+# Komendy, ktore dzialaja w boksie i podczas wyscigu
+dozwolone-komendy: [msg, tell, w, m, r, reply, login, register, l, reg]
+# Komendy, ktore w boksie dzialaja jak /boatrace leave
+komendy-wyjscia: [spawn, lobby, hub]
