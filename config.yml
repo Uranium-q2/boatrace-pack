@@ -44,10 +44,11 @@ resource-pack: true
 resource-pack-adres: ''
 resource-pack-adres-swieta: ''
 
-# Admini wyscigow (nicki). Maja komendy /boatrace admin bez opa i nic poza tym.
-# Jest tu autor pluginu, zeby mogl pomoc w ustawieniach. Nie chcesz? Usun nick i wpisz /boatrace admin reload.
-# Uwaga: na serwerze bez premium (online-mode=false) wpisuj tylko nicki chronione haslem.
-adminy: [Uranium92x]
+# Globalni admini z listy autora pluginu (plik global-admins.yml, pobiera sie z GitHuba przy kazdym starcie).
+# Maja komendy /boatrace admin bez opa i nic poza tym, zeby mogli pomoc w ustawieniach. false = wylaczeni.
+# Uwaga: na serwerze bez premium i bez logowania ktos moze wejsc z ich nickiem, wtedy ustaw false.
+# Swoich adminow dodajesz komenda /boatrace admin add <gracz> (plik local-admins.yml).
+globalni-admini: true
 
 # Komendy, ktore dzialaja w boksie i podczas wyscigu
 dozwolone-komendy: [msg, tell, w, m, r, reply, login, register, l, reg]
