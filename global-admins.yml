@@ -1,0 +1,6 @@
+# Globalni admini wyscigow: ta sama lista na kazdym serwerze z tym pluginem.
+# Plik pobiera sie z GitHuba autora przy kazdym starcie, wiec zmiany tutaj znikna.
+# Maja tylko komendy /boatrace admin, bez opa.
+# Nie chcesz ich? W config.yml ustaw globalni-admini: false i wpisz /boatrace admin reload.
+# Swoich adminow dodajesz komenda /boatrace admin add <gracz>, sa w local-admins.yml.
+admini: [Uranium92x]
